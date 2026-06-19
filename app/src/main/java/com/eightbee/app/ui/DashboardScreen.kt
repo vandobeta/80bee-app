@@ -142,6 +142,16 @@ fun BootManagerCard(onExecute: (String) -> Unit) {
                 FilledTonalButton(onClick = { onExecute("reboot bootloader") }, modifier = Modifier.weight(1f)) { Text("Bootloader") }
                 FilledTonalButton(onClick = { onExecute("reboot fastboot") }, modifier = Modifier.weight(1f)) { Text("Fastbootd") }
             }
+            Spacer(modifier = Modifier.height(8.dp))
+            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                FilledTonalButton(onClick = { onExecute("reboot dfu") }, modifier = Modifier.weight(1f)) { Text("DFU") }
+                FilledTonalButton(onClick = { onExecute("reboot edl") }, modifier = Modifier.weight(1f)) { Text("EDL") }
+            }
+            Spacer(modifier = Modifier.height(8.dp))
+            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                FilledTonalButton(onClick = { onExecute("reboot bootrom") }, modifier = Modifier.weight(1f)) { Text("Bootrom") }
+                FilledTonalButton(onClick = { onExecute("reboot fdl") }, modifier = Modifier.weight(1f)) { Text("FDL") }
+            }
         }
     }
 }
